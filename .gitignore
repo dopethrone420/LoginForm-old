@@ -1,0 +1,9 @@
+# Visual Studio Cache
+.vs/
+**/.vs/
+# Build folders
+[Bb]in/
+[Oo]bj/
+# Visual Studio user files
+*.user
+*.suo
